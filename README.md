@@ -1,1 +1,2 @@
-# DevOps Projekt
+# DevOps Project
+## Logging
